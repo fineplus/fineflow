@@ -1,3 +1,5 @@
+
+
 <!-- PROJECT LOGO -->
 
 
@@ -45,6 +47,7 @@ cd fineflow
 
 pnpm install
 
+# VITE_API_BASE_URL defaults to http://127.0.0.1:8021
 pnpm tauri dev
 ```
 
